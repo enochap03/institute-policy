@@ -1,0 +1,64 @@
+pip install python-dotenv
+ pip show python-dotenv
+python main.py
+
+
+                 User
+                   │
+                   ▼
+             Router Agent
+                   │
+      ┌────────────┼─────────────┐
+      ▼            ▼             ▼
+  HR Agent   Academic Agent  Grievance Agent
+      │            │             │
+      └────────────┼─────────────┘
+                   ▼
+            Final Response
+The HR Agent answers questions related to leave policies, holidays, office timings, and administrative information."
+The Academic Agent answers questions related to subjects, syllabus, examinations, and academics.
+The Grievance Agent handles student complaints like attendance issues, fee issues, or examination concerns."
+python main.py
+        │
+        ▼
+main() starts
+        │
+        ▼
+Workflow object is created
+        │
+        ▼
+User enters a query
+        │
+        ▼
+Router Agent classifies it
+        │
+        ▼
+Appropriate Agent is selected
+        │
+        ▼
+LLM generates response
+        │
+        ▼
+Answer displayed
+
+
+
+
+main.py
+   │
+   ▼
+Workflow
+   │
+   ▼
+Router Agent
+   │
+   ├───────────────┐
+   ▼               ▼
+HR Agent      Academic Agent
+   │               │
+   └──────┬────────┘
+          ▼
+       ChatGroq
+          │
+          ▼
+      Final Answer
